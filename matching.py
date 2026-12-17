@@ -20,7 +20,8 @@ Output line:
     line, as_written, quantity, unit, ridgeline_part_number, match_method,
     confidence, needs_review, flags [, note]
 Unknown values are null. On a match, `unit` is Ridgeline's unit for the part (the
-customer's unit is kept, with a unit_mismatch flag, only when it truly differs). The temporary extraction fields (extraction.TEMP_LINE_FIELDS)
+customer's unit is kept, with a unit_mismatch flag, only when it truly differs). A line
+flagged unit_unclear keeps a null unit instead of getting the catalog unit. The temporary extraction fields (extraction.TEMP_LINE_FIELDS)
 are removed here.
 """
 
@@ -314,7 +315,9 @@ def _match_line(line: dict) -> dict:
         notes += match["note"]
         # The output unit is Ridgeline's unit for the matched part.
         product_unit = _catalog()[part_number]["unit"]
-        if customer_unit is None or customer_unit == product_unit:
+        if customer_unit is None and "unit_unclear" in flags:
+            pass  # the customer's unit is unclear ("we usually get boxes"): leave it null for a person to set
+        elif customer_unit is None or customer_unit == product_unit:
             unit = product_unit
         elif UNIT_EQUIVALENTS.get(customer_unit) == product_unit:
             unit = product_unit

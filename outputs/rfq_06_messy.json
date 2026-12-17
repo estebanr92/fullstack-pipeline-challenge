@@ -8,7 +8,7 @@
       "line": 1,
       "as_written": "bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)",
       "quantity": 300,
-      "unit": "BX",
+      "unit": null,
       "ridgeline_part_number": "RL142504",
       "match_method": "description",
       "confidence": 0.9,

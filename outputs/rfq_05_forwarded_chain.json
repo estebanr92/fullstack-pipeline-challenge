@@ -15,7 +15,8 @@
       "needs_review": false,
       "flags": [
         "revised_in_thread"
-      ]
+      ],
+      "note": "Changed from 3 HP to 5 HP to handle the new mixer"
     },
     {
       "line": 2,
@@ -25,10 +26,12 @@
       "ridgeline_part_number": "RL118373",
       "match_method": "description",
       "confidence": 0.87,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [
-        "revised_in_thread"
-      ]
+        "revised_in_thread",
+        "ambiguous_item"
+      ],
+      "note": "Quantity increased from 20 to 40 for both lines"
     },
     {
       "line": 3,
