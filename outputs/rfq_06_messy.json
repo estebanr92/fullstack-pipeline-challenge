@@ -1,0 +1,92 @@
+{
+  "rfq_id": "rfq_06_messy",
+  "customer_id": "C1008",
+  "customer_name": "Granite Peak Mining",
+  "non_item_rows": [],
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)",
+      "quantity": 300,
+      "unit": "BX",
+      "ridgeline_part_number": "RL142504",
+      "match_method": "description",
+      "confidence": 0.9,
+      "needs_review": true,
+      "flags": [
+        "unit_unclear"
+      ],
+      "note": "we usually get boxes"
+    },
+    {
+      "line": 2,
+      "as_written": "nitrile gloves L - a few boxes",
+      "quantity": null,
+      "unit": "BX",
+      "ridgeline_part_number": "RL153354",
+      "match_method": "description",
+      "confidence": 0.6,
+      "needs_review": true,
+      "flags": [
+        "quantity_unclear",
+        "close_candidates"
+      ],
+      "note": "other close candidates: RL131850"
+    },
+    {
+      "line": 3,
+      "as_written": "NF-778812 x 4 (whatever you have thats equivalent)",
+      "quantity": 4,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "substitute_requested",
+        "unknown_part_number",
+        "no_match"
+      ],
+      "note": "whatever you have thats equivalent"
+    },
+    {
+      "line": 4,
+      "as_written": "6205 bearings sealed qty 24",
+      "quantity": 24,
+      "unit": "EA",
+      "ridgeline_part_number": "RL104165",
+      "match_method": "description",
+      "confidence": 0.88,
+      "needs_review": false,
+      "flags": []
+    },
+    {
+      "line": 5,
+      "as_written": "forklift tires 18x7-8 x4",
+      "quantity": 4,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "ambiguous_item",
+        "no_match",
+        "not_carried"
+      ]
+    },
+    {
+      "line": 6,
+      "as_written": "o-rings 214 buna",
+      "quantity": null,
+      "unit": "PK",
+      "ridgeline_part_number": "RL165909",
+      "match_method": "description",
+      "confidence": 0.89,
+      "needs_review": true,
+      "flags": [
+        "quantity_unclear"
+      ]
+    }
+  ]
+}

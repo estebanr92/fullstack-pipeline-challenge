@@ -5,3 +5,7 @@
 
 # Keep the example template tracked
 !.env.example
+
+# Python
+.venv/
+__pycache__/
