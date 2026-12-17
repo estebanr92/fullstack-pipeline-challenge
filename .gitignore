@@ -1,0 +1,7 @@
+# Environment files
+.env
+.env.*
+*.env
+
+# Keep the example template tracked
+!.env.example

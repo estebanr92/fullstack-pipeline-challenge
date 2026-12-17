@@ -13,3 +13,9 @@ All data is fictional.
 | `check_submission.py` | Checks your deliverables and packs them into the zip you submit. Copy it to your repository root. You can run it any time; run it before each push and as the last step of your recording |
 
 There is no answer key for `rfq_04` to `rfq_06`. Run your pipeline on `rfq_05` and `rfq_06` as they are. The photo (`rfq_04`) can be a stub; the challenge description shows the stub format. Every RFQ still needs its output file.
+# Ridgeline Quote Desk
+## Repository
+## How to Run
+## Approach
+## Evaluation
+## Production
